@@ -1,0 +1,1209 @@
+/* =========================================
+   OPTIKS — OXBLOOD & GOLD-VEINED MARBLE
+   EST. 2010 • SHAHRAH-E-LIAQUAT, KARACHI
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #f7f2ed;
+    --surface: #fcfaf7;
+    --surface-alt: #ede3dc;
+    --dark: #130b0e;
+    --dark-2: #241016;
+    --oxblood: #6e1826;
+    --oxblood-deep: #4e101b;
+    --text: #181013;
+    --muted: #66585d;
+    --gold: #b88c46;
+    --gold-bright: #e2c286;
+    --gold-hairline: rgba(212, 175, 106, 0.42);
+    --border: rgba(110, 24, 38, 0.16);
+}
+
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* =========================================
+   PROCEDURAL MARBLE + GOLDEN VEIN TEXTURES
+========================================= */
+
+/* Light Ivory Marble with Delicate Gold & Stone Veins */
+.marble-light {
+    background-color: #f7f2ed;
+    background-image:
+        radial-gradient(ellipse at 18% 25%, rgba(255, 255, 255, 0.85), transparent 55%),
+        radial-gradient(ellipse at 82% 75%, rgba(226, 208, 196, 0.5), transparent 55%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800' preserveAspectRatio='none'%3E%3Cpath d='M-50 160 C 200 90, 380 260, 620 180 C 850 105, 980 290, 1260 200' fill='none' stroke='%23cbb8aa' stroke-width='1.8' stroke-opacity='0.28'/%3E%3Cpath d='M-40 520 C 220 430, 470 610, 740 490 C 960 390, 1090 540, 1260 470' fill='none' stroke='%23c49d5a' stroke-width='1.4' stroke-opacity='0.34'/%3E%3Cpath d='M160 -30 C 310 190, 260 410, 480 610 C 600 720, 720 770, 860 840' fill='none' stroke='%23cfa968' stroke-width='1.1' stroke-opacity='0.30'/%3E%3Cpath d='M780 -20 C 710 190, 890 360, 810 560 C 760 680, 910 760, 1040 830' fill='none' stroke='%23b9a499' stroke-width='1.5' stroke-opacity='0.22'/%3E%3Cpath d='M-20 340 C 320 310, 520 220, 820 320 C 1010 380, 1130 290, 1240 330' fill='none' stroke='%23d4b06a' stroke-width='0.9' stroke-opacity='0.28'/%3E%3C/svg%3E");
+    background-size: cover;
+}
+
+.marble-light-alt {
+    background-color: #fcfaf7;
+    background-image:
+        radial-gradient(ellipse at 75% 20%, rgba(244, 232, 224, 0.55), transparent 55%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800' preserveAspectRatio='none'%3E%3Cpath d='M-30 240 C 260 150, 460 320, 780 210 C 990 140, 1110 260, 1250 180' fill='none' stroke='%23c8a15d' stroke-width='1.2' stroke-opacity='0.26'/%3E%3Cpath d='M250 -20 C 340 240, 560 410, 490 830' fill='none' stroke='%23cbb8aa' stroke-width='1.5' stroke-opacity='0.22'/%3E%3Cpath d='M-40 640 C 310 570, 620 710, 1250 580' fill='none' stroke='%23d1ac68' stroke-width='1' stroke-opacity='0.24'/%3E%3C/svg%3E");
+    background-size: cover;
+}
+
+/* Dark Obsidian-Oxblood Marble with Shimmering Gold Veins */
+.marble-dark {
+    background-color: #140b0e;
+    background-image:
+        radial-gradient(circle at 78% 28%, rgba(139, 34, 51, 0.42), transparent 46%),
+        radial-gradient(circle at 18% 82%, rgba(212, 175, 106, 0.14), transparent 44%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800' preserveAspectRatio='none'%3E%3Cpath d='M-60 210 C 180 120, 390 290, 670 190 C 900 110, 1040 260, 1260 160' fill='none' stroke='%23e2c286' stroke-width='1.6' stroke-opacity='0.26'/%3E%3Cpath d='M-40 590 C 240 480, 500 660, 810 520 C 1000 430, 1120 560, 1260 490' fill='none' stroke='%23d4af6a' stroke-width='1.3' stroke-opacity='0.24'/%3E%3Cpath d='M220 -30 C 330 200, 290 420, 520 640 C 640 750, 760 790, 910 850' fill='none' stroke='%23e8cfa0' stroke-width='1' stroke-opacity='0.22'/%3E%3Cpath d='M840 -30 C 760 210, 930 390, 830 610 C 790 710, 930 780, 1080 840' fill='none' stroke='%238b2233' stroke-width='2.2' stroke-opacity='0.38'/%3E%3C/svg%3E"),
+        linear-gradient(135deg, #130b0e 0%, #241016 100%);
+    background-size: cover;
+}
+
+/* Rich Oxblood Final CTA Marble */
+.marble-oxblood {
+    background-color: #6e1826;
+    background-image:
+        radial-gradient(circle at 25% 25%, rgba(226, 194, 134, 0.22), transparent 50%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 600' preserveAspectRatio='none'%3E%3Cpath d='M-50 140 C 260 60, 480 280, 820 140 C 1020 60, 1120 200, 1260 120' fill='none' stroke='%23e2c286' stroke-width='1.8' stroke-opacity='0.34'/%3E%3Cpath d='M-40 460 C 310 380, 620 540, 1260 390' fill='none' stroke='%23f2dcb0' stroke-width='1.2' stroke-opacity='0.28'/%3E%3C/svg%3E"),
+        linear-gradient(135deg, #58121e 0%, #7d1e2e 100%);
+    background-size: cover;
+}
+
+.gold-veins {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(115deg, transparent 22%, rgba(226, 194, 134, 0.05) 48%, transparent 72%);
+    pointer-events: none;
+}
+
+/* =========================================
+   LOADER
+========================================= */
+.loader {
+    position: fixed;
+    inset: 0;
+    background: var(--dark);
+    color: #ffffff;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.55s ease, visibility 0.55s ease;
+}
+
+.loader.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-logo {
+    font-size: 2.3rem;
+    font-weight: 700;
+    letter-spacing: 0.28em;
+}
+
+.loader-logo span {
+    color: var(--gold-bright);
+}
+
+.loader-sub {
+    margin-top: 10px;
+    font-size: 0.65rem;
+    letter-spacing: 0.28em;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.loader-line {
+    width: 80px;
+    height: 2px;
+    background: var(--gold-bright);
+    margin-top: 22px;
+    animation: loaderLine 1.2s ease-in-out infinite;
+}
+
+@keyframes loaderLine {
+    0% { transform: scaleX(0); transform-origin: left; }
+    50% { transform: scaleX(1); transform-origin: left; }
+    51% { transform-origin: right; }
+    100% { transform: scaleX(0); transform-origin: right; }
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    padding: 0 6vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #ffffff;
+    z-index: 1000;
+    transition: background 0.35s ease, backdrop-filter 0.35s ease, border-color 0.35s ease;
+}
+
+.navbar.scrolled {
+    background: rgba(19, 11, 14, 0.92);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(226, 194, 134, 0.2);
+}
+
+.logo,
+.footer-logo {
+    font-size: 1.48rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+.logo span,
+.footer-logo span {
+    color: var(--gold-bright);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    opacity: 0.8;
+    transition: 0.25s ease;
+}
+
+.nav-links a:hover {
+    opacity: 1;
+    color: var(--gold-bright);
+}
+
+.mobile-cta {
+    display: none;
+}
+
+.nav-button {
+    border: 1px solid rgba(226, 194, 134, 0.6);
+    color: var(--gold-bright);
+    padding: 11px 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: 0.25s ease;
+}
+
+.nav-button:hover {
+    background: var(--gold-bright);
+    color: var(--dark);
+}
+
+.menu-button {
+    display: none;
+    background: transparent;
+    border: none;
+    width: 34px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.menu-button span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #ffffff;
+    margin: 6px 0;
+}
+
+/* =========================================
+   HERO
+========================================= */
+.hero {
+    min-height: 100vh;
+    position: relative;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    padding: 140px 8vw 105px;
+    overflow: hidden;
+    border-bottom: 2px solid var(--gold-hairline);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 820px;
+}
+
+.eyebrow,
+.section-label,
+.small-heading {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+}
+
+.eyebrow {
+    color: var(--gold-bright);
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(3.9rem, 8.6vw, 8rem);
+    line-height: 0.92;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
+.hero h1 em {
+    color: var(--gold-bright);
+    font-style: italic;
+}
+
+.hero-text {
+    max-width: 560px;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.78;
+    margin-top: 28px;
+    font-size: 1.02rem;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 36px;
+}
+
+.primary-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 26px;
+    background: linear-gradient(135deg, #e2c286, #c69a50);
+    color: var(--dark);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: 0.25s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.primary-button:hover {
+    background: #ffffff;
+    color: var(--dark);
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 16px 24px;
+    border: 1px solid rgba(226, 194, 134, 0.5);
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: 0.25s ease;
+}
+
+.secondary-button:hover {
+    background: var(--oxblood);
+    border-color: var(--gold-bright);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 34px;
+    left: 8vw;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    color: rgba(226, 194, 134, 0.72);
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+}
+
+.scroll-indicator {
+    position: absolute;
+    right: 4vw;
+    bottom: 48px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.58rem;
+    letter-spacing: 0.2em;
+    transform: rotate(90deg);
+}
+
+.scroll-indicator div {
+    width: 42px;
+    height: 1px;
+    background: var(--gold-bright);
+}
+
+/* =========================================
+   GENERAL SECTIONS
+========================================= */
+.section {
+    padding: 115px 8vw;
+}
+
+.section-label {
+    display: flex;
+    gap: 22px;
+    color: var(--muted);
+    margin-bottom: 58px;
+}
+
+.section-label span:first-child {
+    color: var(--oxblood);
+}
+
+/* =========================================
+   INTRO
+========================================= */
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 8vw;
+}
+
+.intro h2,
+.section-heading h2,
+.services-title h2,
+.about-content h2,
+.contact-title h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.8rem, 5.4vw, 5.2rem);
+    line-height: 0.98;
+    font-weight: 600;
+    letter-spacing: -0.025em;
+}
+
+.intro h2 span,
+.section-heading h2 em,
+.services-title h2 em,
+.about-content h2 em,
+.contact-title h2 em {
+    color: var(--oxblood);
+    font-style: italic;
+}
+
+.intro-text {
+    padding-top: 8px;
+}
+
+.intro-text p {
+    color: var(--muted);
+    line-height: 1.85;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+/* =========================================
+   STATS
+========================================= */
+.stats {
+    color: #ffffff;
+    padding: 72px 8vw;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+    border-top: 1px solid var(--gold-hairline);
+    border-bottom: 1px solid var(--gold-hairline);
+}
+
+.stat {
+    border-left: 1px solid rgba(226, 194, 134, 0.32);
+    padding-left: 24px;
+}
+
+.stat strong {
+    font-size: clamp(2.3rem, 4.4vw, 3.8rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    color: #ffffff;
+}
+
+.stat > div > span {
+    color: var(--gold-bright);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-left: 4px;
+}
+
+.stat p {
+    color: rgba(226, 194, 134, 0.78);
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+    margin-top: 8px;
+}
+
+/* =========================================
+   COLLECTION
+========================================= */
+.section-heading {
+    display: grid;
+    grid-template-columns: 1fr 0.65fr;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 56px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    line-height: 1.75;
+}
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+.product-card {
+    cursor: pointer;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.product-image {
+    height: 360px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 36px;
+    overflow: hidden;
+    border-bottom: 1px solid var(--gold-hairline);
+}
+
+.tone-one {
+    background: radial-gradient(circle at 50% 45%, #efe3da, #c6b0a2);
+    color: var(--dark);
+}
+
+.tone-two {
+    background: radial-gradient(circle at 50% 45%, #e5dedf, #9c8c91);
+    color: var(--dark);
+}
+
+.tone-three {
+    background: radial-gradient(circle at 50% 45%, #5b1824, #18090d);
+    color: var(--gold-bright);
+}
+
+.tone-four {
+    background: radial-gradient(circle at 50% 45%, #3b131b, #140b0e);
+    color: var(--gold-bright);
+}
+
+.product-number {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    opacity: 0.78;
+}
+
+.frame-svg {
+    width: 72%;
+    max-width: 240px;
+    height: auto;
+    transition: transform 0.45s ease;
+}
+
+.product-card:hover .frame-svg {
+    transform: scale(1.06);
+}
+
+.product-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 24px;
+}
+
+.product-info h3 {
+    font-size: 1.08rem;
+    font-weight: 600;
+}
+
+.product-info p {
+    color: var(--muted);
+    font-size: 0.82rem;
+    margin-top: 5px;
+}
+
+.arrow {
+    font-size: 1.3rem;
+    color: var(--oxblood);
+    transition: 0.25s ease;
+}
+
+.product-card:hover .arrow {
+    transform: translate(4px, -4px);
+    color: var(--gold);
+}
+
+/* SPECIALTY BANNER */
+.specialty-banner {
+    margin-top: 40px;
+    padding: 42px;
+    color: #ffffff;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    border: 1px solid var(--gold-hairline);
+}
+
+.specialty-item span {
+    color: var(--gold-bright);
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+.specialty-item h4 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.75rem;
+    margin-top: 8px;
+}
+
+.specialty-item p {
+    color: rgba(255, 255, 255, 0.74);
+    font-size: 0.86rem;
+    line-height: 1.7;
+    margin-top: 8px;
+}
+
+/* =========================================
+   SERVICES
+========================================= */
+.services-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 8vw;
+}
+
+.services-title p {
+    max-width: 400px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-top: 26px;
+}
+
+.service-item {
+    border-top: 1px solid var(--border);
+    padding: 28px 0;
+    display: grid;
+    grid-template-columns: 45px 1fr 24px;
+    gap: 18px;
+    align-items: start;
+    transition: 0.25s ease;
+}
+
+.service-item:last-child {
+    border-bottom: 1px solid var(--border);
+}
+
+.service-item:hover {
+    padding-left: 10px;
+}
+
+.service-item > span {
+    color: var(--oxblood);
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding-top: 4px;
+}
+
+.service-item h3 {
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.service-item p {
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.72;
+    max-width: 520px;
+    margin-top: 8px;
+}
+
+.service-item b {
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: var(--gold);
+}
+
+/* =========================================
+   QUOTE
+========================================= */
+.quote-section {
+    position: relative;
+    color: #ffffff;
+    text-align: center;
+    padding: 130px 8vw;
+    border-top: 1px solid var(--gold-hairline);
+    border-bottom: 1px solid var(--gold-hairline);
+}
+
+.quote-inner {
+    position: relative;
+    z-index: 2;
+}
+
+.quote-mark {
+    color: var(--gold-bright);
+    font-family: Georgia, serif;
+    font-size: 5rem;
+    line-height: 0.5;
+}
+
+blockquote {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.8rem, 6vw, 5.6rem);
+    line-height: 1.02;
+    max-width: 960px;
+    margin: 30px auto;
+}
+
+blockquote em {
+    color: var(--gold-bright);
+    font-style: italic;
+}
+
+.quote-section p {
+    color: rgba(226, 194, 134, 0.75);
+    font-size: 0.68rem;
+    letter-spacing: 0.22em;
+}
+
+/* =========================================
+   ABOUT
+========================================= */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8vw;
+    align-items: center;
+}
+
+.about-visual {
+    height: 500px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border: 1px solid var(--gold-hairline);
+}
+
+.about-ring {
+    position: absolute;
+    border: 1px solid rgba(226, 194, 134, 0.34);
+    border-radius: 50%;
+}
+
+.about-ring.outer { width: 410px; height: 410px; }
+.about-ring.inner { width: 290px; height: 290px; }
+
+.about-monogram {
+    width: 170px;
+    height: 170px;
+    border: 2px solid var(--gold-bright);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold-bright);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 6.5rem;
+    position: relative;
+    z-index: 2;
+}
+
+.about-badge {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    padding: 11px 16px;
+    background: var(--gold-bright);
+    color: var(--dark);
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+.small-heading {
+    color: var(--oxblood);
+    margin-bottom: 20px;
+}
+
+.about-content > p:not(.small-heading) {
+    color: var(--muted);
+    line-height: 1.85;
+    margin-top: 22px;
+    max-width: 540px;
+}
+
+.text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 32px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--oxblood);
+    color: var(--oxblood);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+}
+
+.text-link span {
+    transition: 0.25s ease;
+}
+
+.text-link:hover span {
+    transform: translateX(5px);
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 8vw;
+}
+
+.contact-title p {
+    max-width: 500px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin-top: 24px;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+}
+
+.contact-wa {
+    background: var(--oxblood);
+    color: #ffffff;
+}
+
+.contact-wa:hover {
+    background: var(--dark);
+    color: var(--gold-bright);
+}
+
+.outline-dark-button {
+    display: inline-flex;
+    align-items: center;
+    padding: 16px 24px;
+    border: 1px solid var(--oxblood);
+    color: var(--oxblood);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: 0.25s ease;
+}
+
+.outline-dark-button:hover {
+    background: var(--oxblood);
+    color: #ffffff;
+}
+
+.contact-details {
+    border-top: 1px solid var(--border);
+}
+
+.contact-item {
+    border-bottom: 1px solid var(--border);
+    padding: 25px 0;
+}
+
+.contact-item span {
+    color: var(--oxblood);
+    font-size: 0.64rem;
+    letter-spacing: 0.2em;
+    font-weight: 700;
+}
+
+.contact-item p {
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-top: 8px;
+}
+
+/* =========================================
+   FINAL CTA
+========================================= */
+.final-cta {
+    position: relative;
+    color: #ffffff;
+    text-align: center;
+    padding: 120px 8vw;
+    border-top: 1px solid var(--gold-hairline);
+}
+
+.final-cta-inner {
+    position: relative;
+    z-index: 2;
+}
+
+.final-cta p {
+    font-size: 0.7rem;
+    letter-spacing: 0.24em;
+    font-weight: 700;
+    color: var(--gold-bright);
+}
+
+.final-cta h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(3.1rem, 7vw, 6.8rem);
+    line-height: 0.94;
+    margin: 22px 0 42px;
+    letter-spacing: -0.025em;
+}
+
+.final-cta h2 em {
+    font-style: italic;
+    color: var(--gold-bright);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+footer {
+    color: #ffffff;
+    padding: 60px 8vw 28px;
+    border-top: 1px solid var(--gold-hairline);
+}
+
+.footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(226, 194, 134, 0.2);
+    gap: 24px;
+}
+
+.footer-top > p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.82rem;
+}
+
+.footer-links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: 0.25s ease;
+}
+
+.footer-links a:hover {
+    color: var(--gold-bright);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 24px;
+    color: rgba(255, 255, 255, 0.45);
+    font-size: 0.68rem;
+}
+
+/* =========================================
+   MODAL
+========================================= */
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(12, 6, 8, 0.72);
+    backdrop-filter: blur(6px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 2000;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s ease;
+}
+
+.modal-backdrop.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-card {
+    max-width: 500px;
+    width: 100%;
+    padding: 40px 34px;
+    position: relative;
+    border: 1px solid var(--gold);
+}
+
+.modal-close {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    background: transparent;
+    border: 1px solid var(--border);
+    width: 34px;
+    height: 34px;
+    cursor: pointer;
+    color: var(--text);
+}
+
+.modal-tag {
+    color: var(--oxblood);
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+}
+
+.modal-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 2.3rem;
+    margin-top: 10px;
+}
+
+.modal-desc {
+    color: var(--muted);
+    line-height: 1.75;
+    margin-top: 14px;
+    font-size: 0.94rem;
+}
+
+.modal-specs {
+    margin-top: 18px;
+    padding: 12px 14px;
+    background: var(--surface-alt);
+    border-left: 3px solid var(--gold);
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.modal-actions {
+    margin-top: 26px;
+}
+
+.modal-actions .primary-button {
+    background: var(--oxblood);
+    color: #ffffff;
+}
+
+.modal-actions .primary-button:hover {
+    background: var(--dark);
+    color: var(--gold-bright);
+}
+
+/* =========================================
+   BACK TO TOP
+========================================= */
+.back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--gold);
+    background: var(--dark);
+    color: var(--gold-bright);
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: 0.25s ease;
+    z-index: 500;
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--oxblood);
+    color: #ffffff;
+}
+
+/* =========================================
+   SCROLL REVEAL
+========================================= */
+.reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media (max-width: 900px) {
+    .nav-links {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: var(--dark);
+        flex-direction: column;
+        padding: 36px 24px;
+        gap: 22px;
+        transform: translateY(-150%);
+        transition: 0.35s ease;
+        border-bottom: 1px solid var(--gold-hairline);
+    }
+
+    .nav-links.active {
+        transform: translateY(0);
+    }
+
+    .mobile-cta {
+        display: inline-block;
+        border: 1px solid var(--gold-bright);
+        padding: 12px 24px;
+        color: var(--gold-bright);
+        opacity: 1 !important;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .intro-grid,
+    .services-grid,
+    .about-grid,
+    .contact-grid,
+    .section-heading,
+    .collection-grid,
+    .specialty-banner {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-image {
+        height: 310px;
+    }
+
+    .about-visual {
+        height: 390px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 82px 6vw;
+    }
+
+    .hero {
+        padding: 118px 6vw 100px;
+    }
+
+    .hero-bottom {
+        left: 6vw;
+        gap: 14px;
+    }
+
+    .scroll-indicator {
+        display: none;
+    }
+
+    .stats {
+        padding: 54px 6vw;
+        gap: 28px 14px;
+    }
+
+    .stat {
+        padding-left: 14px;
+    }
+
+    .specialty-banner {
+        padding: 28px 22px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
