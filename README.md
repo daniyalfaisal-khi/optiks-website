@@ -2,8 +2,9 @@
 
 A responsive business website built for **OPTIKS** (Est. 2010), an optical store located at Shahrah-e-Liaquat, Karachi, Pakistan.
 
-## Live Websitehttps://www.google.com/url?sa=E&q=https%3A%2F%2Fdaniyalfaisal-khi.github.io%2Foptiks-website%2F
-- **Live Link:** https://www.google.com/url?sa=E&q=https%3A%2F%2Fdaniyalfaisal-khi.github.io%2Foptiks-website%2F
+## Live Website
+- **Live Link:** https://daniyalfaisal-khi.github.io/optiks-website/
+
 ## Key Features
 - Custom Oxblood & gold-veined marble aesthetic with editorial typography
 - Responsive layout for both mobile phones and desktop screens
